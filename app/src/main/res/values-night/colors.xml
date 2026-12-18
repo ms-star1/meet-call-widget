@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="meet_green">#4DB6AC</color>
+    <color name="meet_green_dark">#00897B</color>
+    <color name="meet_green_container">#004D40</color>
+    <color name="meet_on_green_container">#C8F5EE</color>
+
+    <color name="meet_blue">#669DF6</color>
+    <color name="meet_blue_container">#174EA6</color>
+
+    <color name="surface_bg">#111514</color>
+    <color name="surface_card">#1B2120</color>
+    <color name="text_primary">#E8EFED</color>
+    <color name="text_secondary">#A3B1AE</color>
+    <color name="divider_subtle">#2B3331</color>
+
+    <color name="widget_bg">#E61B2120</color>
+    <color name="widget_stroke">#33FFFFFF</color>
+    <color name="widget_text">#F1F5F4</color>
+    <color name="badge_border">#1B2120</color>
+
+    <color name="warning_bg">#3A2912</color>
+    <color name="warning_text">#FFCC80</color>
+</resources>

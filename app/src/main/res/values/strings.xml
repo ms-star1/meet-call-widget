@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meet Call Widget</string>
+    <string name="widget_name">Google Meet Kontakt</string>
+    <string name="widget_description">Startet per Tipp direkt einen Google Meet Video- oder Audioanruf mit dem gewählten Kontakt.</string>
+    <string name="widget_config_title">Kontakt für Widget wählen</string>
+    <string name="main_subtitle">Kontakt antippen, um direkt ein Meet-Widget auf dem Homescreen hinzuzufügen</string>
+    <string name="config_subtitle">Wähle einen Kontakt und den gewünschten Anruftyp für dieses Widget</string>
+
+    <string name="call_type_video">Videoanruf</string>
+    <string name="call_type_audio">Audioanruf</string>
+    <string name="search_contacts_hint">Kontakt oder Nummer suchen…</string>
+    <string name="filter_all">Alle</string>
+    <string name="filter_meet_only">Mit Google Meet</string>
+    <string name="badge_meet">Meet</string>
+
+    <string name="permission_title">Kontakte-Zugriff benötigt</string>
+    <string name="permission_description">Damit du einen Kontakt für dein Google Meet Widget auswählen kannst, benötigt die App Lesezugriff auf deine Kontakte. Alle Daten bleiben lokal auf deinem Gerät.</string>
+    <string name="permission_grant_button">Zugriff erlauben</string>
+    <string name="permission_settings_button">Einstellungen öffnen</string>
+
+    <string name="empty_contacts">Keine Kontakte gefunden.</string>
+    <string name="meet_not_installed_banner">Google Meet ist auf diesem Gerät nicht installiert. Installiere Google Meet aus dem Play Store, um Direktanrufe zu starten.</string>
+
+    <string name="sheet_call_type_label">Anruftyp für dieses Widget</string>
+    <string name="sheet_phone_label">Telefonnummer auswählen</string>
+    <string name="sheet_add_widget_button">Auf Homescreen hinzufügen</string>
+    <string name="sheet_save_widget_button">Widget speichern</string>
+    <string name="sheet_test_call_button">Anruf testen</string>
+
+    <string name="widget_pin_requested">Bestätige das Hinzufügen im Homescreen-Dialog.</string>
+    <string name="widget_pin_unsupported">Dein Launcher unterstützt kein direktes Anheften. Halte stattdessen den Homescreen gedrückt → Widgets → „Google Meet Kontakt“.</string>
+    <string name="widget_added_toast">Meet-Widget für %1$s wurde hinzugefügt!</string>
+    <string name="widget_unconfigured">Kontakt wählen</string>
+
+    <string name="meet_not_installed">Google Meet ist nicht installiert. Play Store wird geöffnet…</string>
+    <string name="meet_direct_call_fallback">Direktanruf nicht verfügbar – Google Meet wird geöffnet.</string>
+    <string name="meet_launch_failed">Google Meet konnte nicht gestartet werden.</string>
+    <string name="widget_preview_contact">Anna</string>
+</resources>

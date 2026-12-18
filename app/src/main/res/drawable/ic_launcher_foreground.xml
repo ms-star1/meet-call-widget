@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Camera body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,39 C30.69,39 28,41.69 28,45 L28,63 C28,66.31 30.69,69 34,69 L60,69 C63.31,69 66,66.31 66,63 L66,57.5 L77.5,66 C78.9,67.03 80.8,66.03 80.8,64.29 L80.8,43.71 C80.8,41.97 78.9,40.97 77.5,42 L66,50.5 L66,45 C66,41.69 63.31,39 60,39 Z" />
+    <!-- Subtle person silhouette inside camera -->
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M47,49.5 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0" />
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M39,62.5 C39,58.2 42.6,55.5 47,55.5 C51.4,55.5 55,58.2 55,62.5 Z" />
+</vector>
